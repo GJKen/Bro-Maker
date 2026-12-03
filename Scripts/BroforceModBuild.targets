@@ -23,6 +23,11 @@
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net35" Version="1.0.3" />
   </ItemGroup>
 
+  <!-- Windows 使用自定义依赖目录时，仍搜索 .NET 3.5 系统引用程序集。 -->
+  <PropertyGroup Condition="'$(OS)' == 'Windows_NT' AND '$(TargetFrameworkVersion)' == 'v3.5'">
+    <AssemblySearchPaths>$(AssemblySearchPaths);$(MSBuildProgramFiles32)\Reference Assemblies\Microsoft\Framework\v3.5</AssemblySearchPaths>
+  </PropertyGroup>
+
   <PropertyGroup>
     <UseHardLinksForInstall Condition="'$(UseHardLinksForInstall)' == ''">false</UseHardLinksForInstall>
     <ModContentFolder Condition="'$(ModContentFolder)' == ''">_ModContent</ModContentFolder>
