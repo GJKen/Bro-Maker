@@ -643,7 +643,8 @@
         </member>
         <member name="F:BroMakerLib.CustomObjects.Bros.CustomHero.acceptedDeath">
             <summary>
-            Tracks whether this bro has accepted death. Managed automatically when <see cref="F:BroMakerLib.CustomObjects.Bros.CustomHero.trackDeathRevival" /> is enabled.
+            Set to true when the bro has died and is not immediately reviving. Managed automatically when
+            <see cref="F:BroMakerLib.CustomObjects.Bros.CustomHero.trackDeathRevival" /> is enabled.
             Bros should check <c>if (acceptedDeath) return;</c> after <c>base.Update()</c> to skip their own Update logic when dead.
             </summary>
         </member>

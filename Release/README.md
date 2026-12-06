@@ -1,5 +1,7 @@
 # BroMaker
 
+当前 fork 安装包为 BroMaker 2.6.3，源码、DLL 和安装信息使用同一版本，需配套 RocketLib 2.4.4。联机角色仍需作者适配专属技能和伤害；接入边界见 [联机说明](https://github.com/GJKen/Bro-Maker/blob/main/docs/networking.md)。
+
 BroMaker allows you to load custom bro mods into the game and provides modders with a library to greatly decrease the difficulty of adding custom bros to the game.
 
 ## Installing BroMaker and Custom Bros
@@ -36,7 +38,7 @@ Then you can check their unlock requirements and play their unlock level if they
 
 ## Known Issues
 
-- Custom bros don't work online
+- 自定义角色已接入公共联机层并有有限验证；专属机制仍由角色作者适配，不能视为所有角色均已支持联机。
 
 ## Credits
 

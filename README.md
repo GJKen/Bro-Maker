@@ -11,13 +11,13 @@
 * All of my mods require [Unity Mod Manager](https://thunderstore.io/c/broforce/p/UMM/UMM/) (install via [r2modman](https://thunderstore.io/c/broforce/p/ebkr/r2modman/)).
 * Also requires [RocketLib](https://thunderstore.io/c/broforce/p/RocketLib/RocketLib/)
 * The installation guide can be found [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2434812447).  
-* The latest Release is in the `/Release/` folder.
+* 当前 fork 安装包：[BroMaker 2.6.3](./Release/BroMaker-BroMaker-2.6.3.zip)，需配套 RocketLib 2.4.4。
 
 * To install custom bros, unzip the archive in `Broforce/BroMaker_Storage/`
 
 ## Known Issues
 
-* 当前开发分支已接入 RocketLib 公共联机层，并有双端有限验证。角色专属机制仍须作者适配，不能将全部自定义角色视为已支持联机；既有 Release 包也不代表包含当前开发改动。
+* 当前源码与 2.6.3 安装包已接入 RocketLib 公共联机层，并有双端有限验证。角色专属机制仍须作者适配，不能将全部自定义角色视为已支持联机；本轮版本统一未新增双端实机验收。
 
 ## How to Spawn as a Custom Bro
 

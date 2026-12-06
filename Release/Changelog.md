@@ -1,15 +1,12 @@
-## 本机部署包（2.6.2）
-- 安装包已同步本机当前部署的 `BroMakerLib.dll`，安装信息仍为 2.6.2。
-- 本次仅同步部署产物，未重新编译或新增实机验收。
-
 ## v2.7.0 (unreleased)
 - Add utilities for reducing boilerplate code across custom bros.
 - Fix bug with logging on Linux
 
-## v2.6.3（待发布）
+## v2.6.3
 - 修复自定义角色介绍画面中断头像闪光后，头像亮度未恢复的问题。
 - 修复承太郎等基于原版角色制作的自定义角色首次出场介绍无法开始的问题。
-- 本节记录开发源码变更；源码版本与本机部署包版本分别维护。
+- 源码、DLL 内部版本、安装信息与安装包统一为 2.6.3，配套 RocketLib 2.4.4。
+- 本轮重新编译并同步本机安装，未新增双端实机验收。
 
 ## v2.6.2
 - Add handling for exceptions thrown while preloading bro assets.

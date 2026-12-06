@@ -11,5 +11,5 @@
   ],
   "AssemblyName": "BroMakerLib.dll",
   "EntryMethod": "BroMakerLib.Main.Load",
-  "Repository": "https://raw.githubusercontent.com/Gorzontrok/Bro-Maker/main/Repository.json"
+  "Repository": "https://raw.githubusercontent.com/GJKen/Bro-Maker/main/Repository.json"
 }
